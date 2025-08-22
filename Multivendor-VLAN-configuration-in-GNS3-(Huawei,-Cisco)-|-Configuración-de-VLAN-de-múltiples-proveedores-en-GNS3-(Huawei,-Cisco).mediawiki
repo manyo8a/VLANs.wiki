@@ -1,0 +1,105 @@
+Multivendor VLAN configuration in GNS3 (Huawei, Cisco) | Configuración de VLAN de múltiples proveedores en GNS3 (Huawei, Cisco)
+
+What is a VLAN?
+
+VLAN, or Virtual LAN, is a logical network segment that allows you to group devices as if they were on the same physical network, regardless of their actual physical location. VLANs improve network management, enhance security, and optimize network traffic flow by creating separate broadcast domains within a single physical network. 
+
+¿Qué es una VLAN?
+
+Una VLAN, o LAN virtual, es un segmento de red lógico que permite agrupar dispositivos como si estuvieran en la misma red física, independientemente de su ubicación física. Las VLAN mejoran la gestión de la red, optimizan la seguridad y optimizan el flujo de tráfico al crear dominios de difusión independientes dentro de una misma red física.
+
+Para esta practica en GNS3 usare las siguientes versiones de Switch:
+
+For this practice in GNS3, I will use the following versions of the Switch:
+
+* 2 Switch Huawei CE6800
+* 1 Switch Cisco  VIOSL2 Version 15.2(4.0.55)E
+
+Comenzamos!
+
+Let's begin!
+
+Creamos un nuevo proyecto en GNS3 y arrastramos 2 Switches Huawei CE 6800 y un Switch Cisco VIOSL2. Y 4 VPCs
+
+We create a new project in GNS3 and drag 2 Huawei CE 6800 Switches and a Cisco VIOSL2 Switch. And 4 VPCs
+
+<img width="926" height="514" alt="Captura desde 2025-08-21 17-44-09" src="https://github.com/user-attachments/assets/617be497-b2e0-4f96-82b8-556c702002c7" />
+
+Cambiamos los nombres de los Switches. Los dos switches huawei seran SW1 y SW2 respectivamente y el Switch Cisco sera SW3.
+
+We changed the names of the switches. The two Huawei switches will be designated as SW1 and SW2, respectively, and the Cisco switch will be designated as SW3.
+
+<img width="926" height="514" alt="Captura desde 2025-08-21 17-50-30" src="https://github.com/user-attachments/assets/dd127c01-0079-470f-b3f3-cbee648c3fed" />
+
+Ahora vamos a interconectar los 3 Switches y las 4 VPCs, quedan interconectados así: 
+
+Now we are going to interconnect the 3 Switches and the 4 VPCs; they are interconnected like this:
+
+
+<img width="446" height="169" alt="imagen" src="https://github.com/user-attachments/assets/ac3a71d7-1cf3-4799-9c02-ad171498df86" />
+
+Las interconexiones nos quedan de esta manera:
+
+The interconnections are as follows:
+
+
+<img width="882" height="530" alt="Captura desde 2025-08-21 18-09-56" src="https://github.com/user-attachments/assets/e14dbdfa-fbd6-4cb3-a247-c78196a68780" />
+
+Encendemos los dispositivos y esperamos a que terminen de cargar, para iniciar con la configuración.
+
+We turn on the devices and wait for them to finish loading before starting the configuration.
+
+Los switches huawei SW1 y SW2.
+
+Huawei switches SW1 and SW2.
+
+<img width="882" height="530" alt="Captura desde 2025-08-21 18-15-01" src="https://github.com/user-attachments/assets/32579786-81af-4a54-9afe-6f2b62462550" />
+
+Y el Switch Cisco.
+
+And the Cisco Switch
+
+<img width="882" height="530" alt="Captura desde 2025-08-21 18-15-11" src="https://github.com/user-attachments/assets/d231f36a-4996-44db-b20a-cb26336afb90" />
+.
+
+Procedemos a configurar los switches:
+
+We proceed to configure the switches:
+
+<img width="614" height="710" alt="Captura desde 2025-08-21 19-41-48" src="https://github.com/user-attachments/assets/20fa0263-cbc4-413d-b25c-7b830d73db5f" />
+
+
+
+<img width="554" height="832" alt="Captura desde 2025-08-21 19-42-29" src="https://github.com/user-attachments/assets/f7b9f17a-f71a-4b57-8076-720e935cce58" />
+
+
+<img width="554" height="832" alt="Captura desde 2025-08-21 19-43-09" src="https://github.com/user-attachments/assets/13362b91-e4fa-487f-b12d-4232de96cc77" />
+
+
+
+Y ahora configuramos las PCs
+
+And now we configure the PCs
+.
+<img width="573" height="524" alt="Captura desde 2025-08-21 19-44-16" src="https://github.com/user-attachments/assets/04b42a23-9860-4441-bd4d-1fa8cfba5ceb" />
+
+
+
+Ahora vamos a validar la conectividad entre PCs
+
+Now, we will validate the connectivity between PCs.
+
+Desde PC1 a PC3
+
+From PC1 to PC3
+
+<img width="930" height="281" alt="Captura desde 2025-08-21 19-20-40" src="https://github.com/user-attachments/assets/392f4541-5b27-4446-a343-1de4cfbc0c12" />
+
+
+Desde PC2 a PC4
+
+From PC2 to PC4
+
+<img width="1121" height="281" alt="Captura desde 2025-08-21 19-20-46" src="https://github.com/user-attachments/assets/8f0f13d2-240f-49a3-a765-c785af1de206" />
+
+
