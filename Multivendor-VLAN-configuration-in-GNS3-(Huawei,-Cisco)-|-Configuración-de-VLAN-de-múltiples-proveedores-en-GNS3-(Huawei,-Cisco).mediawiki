@@ -80,7 +80,9 @@ We proceed to configure the switches:
 Y ahora configuramos las PCs
 
 And now we configure the PCs
-.
+
+
+
 <img width="573" height="524" alt="Captura desde 2025-08-21 19-44-16" src="https://github.com/user-attachments/assets/04b42a23-9860-4441-bd4d-1fa8cfba5ceb" />
 
 
